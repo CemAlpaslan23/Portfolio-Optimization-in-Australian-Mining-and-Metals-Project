@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Downloaded market data
+data/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
