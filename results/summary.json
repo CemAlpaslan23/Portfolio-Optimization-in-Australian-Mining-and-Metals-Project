@@ -1,0 +1,192 @@
+{
+  "train_period": [
+    "2021-01-05",
+    "2023-12-29"
+  ],
+  "test_period": [
+    "2024-01-02",
+    "2025-05-22"
+  ],
+  "weights": {
+    "Maximum Sharpe": {
+      "BHP.AX": 0.1312,
+      "EVN.AX": 0.0,
+      "FMG.AX": 0.0148,
+      "GOLD.AX": 0.582,
+      "IGO.AX": 0.0,
+      "LTR.AX": 0.0904,
+      "NST.AX": 0.0,
+      "PLS.AX": 0.1816,
+      "RIO.AX": 0.0,
+      "SFR.AX": 0.0,
+      "SVL.AX": 0.0
+    },
+    "Minimum volatility": {
+      "BHP.AX": 0.1017,
+      "EVN.AX": 0.0,
+      "FMG.AX": 0.0,
+      "GOLD.AX": 0.7825,
+      "IGO.AX": 0.0058,
+      "LTR.AX": 0.0204,
+      "NST.AX": 0.0,
+      "PLS.AX": 0.0188,
+      "RIO.AX": 0.0707,
+      "SFR.AX": 0.0,
+      "SVL.AX": 0.0
+    },
+    "Risk parity": {
+      "BHP.AX": 0.0832,
+      "EVN.AX": 0.0578,
+      "FMG.AX": 0.0656,
+      "GOLD.AX": 0.4049,
+      "IGO.AX": 0.0583,
+      "LTR.AX": 0.0431,
+      "NST.AX": 0.0614,
+      "PLS.AX": 0.0461,
+      "RIO.AX": 0.0853,
+      "SFR.AX": 0.0536,
+      "SVL.AX": 0.0407
+    },
+    "Black-Litterman": {
+      "BHP.AX": 0.0909,
+      "EVN.AX": 0.0909,
+      "FMG.AX": 0.0909,
+      "GOLD.AX": 0.1065,
+      "IGO.AX": 0.0909,
+      "LTR.AX": 0.0753,
+      "NST.AX": 0.0909,
+      "PLS.AX": 0.0909,
+      "RIO.AX": 0.0909,
+      "SFR.AX": 0.0909,
+      "SVL.AX": 0.0909
+    },
+    "Minimum CVaR": {
+      "BHP.AX": 0.1803,
+      "EVN.AX": 0.0,
+      "FMG.AX": 0.0,
+      "GOLD.AX": 0.7785,
+      "IGO.AX": 0.0,
+      "LTR.AX": 0.0406,
+      "NST.AX": 0.0,
+      "PLS.AX": 0.0,
+      "RIO.AX": 0.0,
+      "SFR.AX": 0.0006,
+      "SVL.AX": 0.0
+    },
+    "Equal weight": {
+      "BHP.AX": 0.0909,
+      "EVN.AX": 0.0909,
+      "FMG.AX": 0.0909,
+      "GOLD.AX": 0.0909,
+      "IGO.AX": 0.0909,
+      "LTR.AX": 0.0909,
+      "NST.AX": 0.0909,
+      "PLS.AX": 0.0909,
+      "RIO.AX": 0.0909,
+      "SFR.AX": 0.0909,
+      "SVL.AX": 0.0909
+    }
+  },
+  "train": {
+    "Maximum Sharpe": {
+      "annual_return": 0.2715,
+      "annual_volatility": 0.1784,
+      "sharpe_ratio": 1.3537,
+      "max_drawdown": 0.1599,
+      "daily_cvar_95": 0.023
+    },
+    "Minimum volatility": {
+      "annual_return": 0.1188,
+      "annual_volatility": 0.1102,
+      "sharpe_ratio": 0.8065,
+      "max_drawdown": 0.1311,
+      "daily_cvar_95": 0.0149
+    },
+    "Risk parity": {
+      "annual_return": 0.1792,
+      "annual_volatility": 0.1739,
+      "sharpe_ratio": 0.858,
+      "max_drawdown": 0.2201,
+      "daily_cvar_95": 0.0236
+    },
+    "Black-Litterman": {
+      "annual_return": 0.2475,
+      "annual_volatility": 0.2634,
+      "sharpe_ratio": 0.826,
+      "max_drawdown": 0.3169,
+      "daily_cvar_95": 0.0354
+    },
+    "Minimum CVaR": {
+      "annual_return": 0.1246,
+      "annual_volatility": 0.1116,
+      "sharpe_ratio": 0.8472,
+      "max_drawdown": 0.1315,
+      "daily_cvar_95": 0.0147
+    },
+    "Equal weight": {
+      "annual_return": 0.2585,
+      "annual_volatility": 0.2704,
+      "sharpe_ratio": 0.845,
+      "max_drawdown": 0.325,
+      "daily_cvar_95": 0.0364
+    },
+    "ASX 200 ETF": {
+      "annual_return": 0.0909,
+      "annual_volatility": 0.1298,
+      "sharpe_ratio": 0.469,
+      "max_drawdown": 0.1482,
+      "daily_cvar_95": 0.019
+    }
+  },
+  "test": {
+    "Maximum Sharpe": {
+      "annual_return": 0.0571,
+      "annual_volatility": 0.1755,
+      "sharpe_ratio": 0.1546,
+      "max_drawdown": 0.1738,
+      "daily_cvar_95": 0.0221
+    },
+    "Minimum volatility": {
+      "annual_return": 0.2745,
+      "annual_volatility": 0.1328,
+      "sharpe_ratio": 1.8402,
+      "max_drawdown": 0.0712,
+      "daily_cvar_95": 0.0191
+    },
+    "Risk parity": {
+      "annual_return": 0.143,
+      "annual_volatility": 0.1712,
+      "sharpe_ratio": 0.6602,
+      "max_drawdown": 0.1656,
+      "daily_cvar_95": 0.0215
+    },
+    "Black-Litterman": {
+      "annual_return": 0.0106,
+      "annual_volatility": 0.2461,
+      "sharpe_ratio": -0.0787,
+      "max_drawdown": 0.2725,
+      "daily_cvar_95": 0.0332
+    },
+    "Minimum CVaR": {
+      "annual_return": 0.2712,
+      "annual_volatility": 0.1341,
+      "sharpe_ratio": 1.798,
+      "max_drawdown": 0.0696,
+      "daily_cvar_95": 0.0192
+    },
+    "Equal weight": {
+      "annual_return": -0.0017,
+      "annual_volatility": 0.2534,
+      "sharpe_ratio": -0.1251,
+      "max_drawdown": 0.2827,
+      "daily_cvar_95": 0.0343
+    },
+    "ASX 200 ETF": {
+      "annual_return": 0.1205,
+      "annual_volatility": 0.1289,
+      "sharpe_ratio": 0.7018,
+      "max_drawdown": 0.1318,
+      "daily_cvar_95": 0.0196
+    }
+  }
+}
