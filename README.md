@@ -1,4 +1,4 @@
-# Portfolio Optimisation in Australian Mining and Metals
+# Portfolio Optimization in Australian Mining and Metals
 
 This project builds and compares five portfolios of Australian mining stocks and gold. The weights are chosen with data from 2021–2023 and then tested on January 2024 to May 2025, a period the models did not see.
 
